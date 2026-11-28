@@ -1,0 +1,9 @@
+.DS_Store
+data/
+*.o
+/stock_engine
+/backtest
+/score_news
+/ab_compare
+/nse_probe
+.env
